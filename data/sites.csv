@@ -1,4 +1,6 @@
-name,lat,lon,radius_m,control,notes
+site,lat,lon,radius_m,confirmed,note
+Ronti Peak,30.3777,79.7313,240,yes,"Centre of the scar seen in the 2021-02-10 image. Collapsed 7 Feb 2021."
 South Lhonak,27.9146,88.1793,130,no,"Moving strip on the north bank."
 South Lhonak zone 2,27.9174,88.1885,130,no,"Second zone, sped up later."
 Sedongpu,29.8106,94.9244,130,no,"Main glacier. Few usable image pairs."
+Control,,,240,no,"Fill in: bare rock near Ronti Peak, off every glacier and not steep."
