@@ -1,0 +1,5 @@
+site,lat,lon,radius_m,confirmed,note
+Ronti Peak,30.3777,79.7313,240,yes,"Centre of the scar seen in the 2021-02-10 image. Collapsed 7 Feb 2021."
+South Lhonak,27.9125,88.1964,240,no,"Position published for the lake, not the slope. Move it onto the moraine that failed in Oct 2023."
+Sedongpu,,,240,no,"Fill in: a point on the slope you want to watch."
+Control,,,240,no,"Fill in: bare rock near Ronti Peak, off every glacier and not steep."

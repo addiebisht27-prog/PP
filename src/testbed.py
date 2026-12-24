@@ -88,9 +88,9 @@ def misalign(before, after, dx, dy=0.0, order=3):
     """Shift the two scenes apart by (dx, dy) px, faking georeferencing error.
 
     The satellite never points at exactly the same spot twice. Sentinel-2 places
-    a pixel to about 10 m, which is one whole pixel, while the slope creeps
-    roughly a fifth of a pixel a year. The pointing error is several times the
-    signal, so it has to be removed before any real measurement means anything.
+    a pixel to about 10 m, which is one whole pixel, while the slope moved
+    roughly half a pixel to two pixels a year. The pointing error can be as big
+    as the signal, so it has to be removed before any real measurement means anything.
 
     Unlike move_patch, this moves EVERYTHING. That is what makes it a
     misalignment rather than ground motion: real movement is local, pointing

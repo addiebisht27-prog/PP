@@ -81,8 +81,8 @@ def coregister(result, stable_box):
     """Remove the misalignment between the two scenes.
 
     Sentinel-2 georeferencing is good to about 10 m, which is one pixel, while
-    the slope moves about a fifth of a pixel a year. The misalignment is larger
-    than the signal, so it has to come out first.
+    the slope moved about half a pixel to two pixels a year. The misalignment can
+    be as large as the signal, so it has to come out first.
 
     Ground that did not move still reads non-zero, and that reading IS the
     misalignment. Subtract it from everything.
